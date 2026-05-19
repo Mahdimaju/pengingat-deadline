@@ -1,0 +1,162 @@
+/* Reset dan Font Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f7f6; /* Warna latar belakang abu-abu sangat muda */
+    display: flex;
+    justify-content: center;
+    color: #333;
+}
+
+/* Container utama mensimulasikan layar HP */
+.app-container {
+    width: 100%;
+    max-width: 420px; /* Ukuran maksimal untuk tampilan mobile */
+    min-height: 100vh;
+    background-color: #ffffff;
+    position: relative;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+/* Header Styling */
+.app-header {
+    padding: 30px 20px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+.app-header h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #1a1a1a;
+}
+
+.app-header p {
+    font-size: 0.9rem;
+    color: #777;
+    margin-top: 5px;
+}
+
+.profile-pic {
+    width: 45px;
+    height: 45px;
+    background-color: #c00000; /* Menggunakan warna primary sebelumnya */
+    border-radius: 50%;
+}
+
+/* Filter Navigasi */
+.task-filters {
+    display: flex;
+    gap: 10px;
+    padding: 0 20px 20px;
+    overflow-x: auto;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    border: none;
+    background-color: #f0f0f0;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    color: #555;
+    transition: 0.3s;
+}
+
+.filter-btn.active {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+/* Task List & Cards */
+.task-list {
+    padding: 0 20px 100px; /* Padding bawah ekstra untuk ruang tombol FAB */
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.task-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    border: 1px solid #f0f0f0;
+    border-left: 5px solid transparent; /* Slot untuk indikator warna */
+    transition: transform 0.2s;
+}
+
+.task-card:active {
+    transform: scale(0.98);
+}
+
+/* Indikator Urgensi (Warna di sisi kiri) */
+.task-card.urgent { border-left-color: #ff4757; } /* Merah */
+.task-card.warning { border-left-color: #ffa502; } /* Oranye */
+.task-card.safe { border-left-color: #2ed573; }   /* Hijau */
+
+.task-info h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.task-info .subject {
+    font-size: 0.8rem;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.deadline-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    background-color: #f8f9fa;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Checkbox Custom */
+.task-checkbox {
+    width: 22px;
+    height: 22px;
+    accent-color: #1a1a1a;
+    cursor: pointer;
+}
+
+/* Floating Action Button (FAB) */
+.fab-btn {
+    position: absolute;
+    bottom: 30px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #c00000;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 15px rgba(192, 0, 0, 0.3);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.fab-btn:hover {
+    background-color: #a00000;
+    transform: translateY(-3px);
+}

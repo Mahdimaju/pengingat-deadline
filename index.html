@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengingat Deadline Tugas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header Section -->
+        <header class="app-header">
+            <div>
+                <h1>Halo, Mahasiswa! 👋</h1>
+                <p>Kamu punya <strong>2 tugas</strong> yang mendesak hari ini.</p>
+            </div>
+            <div class="profile-pic"></div>
+        </header>
+
+        <!-- Filter/Kategori -->
+        <nav class="task-filters">
+            <button class="filter-btn active">Semua</button>
+            <button class="filter-btn">Hari Ini</button>
+            <button class="filter-btn">Selesai</button>
+        </nav>
+
+        <!-- Daftar Tugas -->
+        <main class="task-list">
+            <!-- Kartu Tugas: Urgensi Tinggi (Merah) -->
+            <div class="task-card urgent">
+                <div class="task-info">
+                    <h3>Laporan Praktikum Jaringan</h3>
+                    <p class="subject">Mata Kuliah: Jaringan Komputer</p>
+                    <span class="deadline-badge">⏳ Hari ini, 23:59</span>
+                </div>
+                <input type="checkbox" class="task-checkbox">
+            </div>
+
+            <!-- Kartu Tugas: Urgensi Menengah (Kuning/Oranye) -->
+            <div class="task-card warning">
+                <div class="task-info">
+                    <h3>Revisi Proposal Proyek</h3>
+                    <p class="subject">Mata Kuliah: Rekayasa Perangkat Lunak</p>
+                    <span class="deadline-badge">📅 Besok, 10:00</span>
+                </div>
+                <input type="checkbox" class="task-checkbox">
+            </div>
+
+            <!-- Kartu Tugas: Urgensi Rendah (Hijau) -->
+            <div class="task-card safe">
+                <div class="task-info">
+                    <h3>Presentasi AI & Cyber Security</h3>
+                    <p class="subject">Mata Kuliah: Keamanan Sistem</p>
+                    <span class="deadline-badge">📅 25 Mei 2026</span>
+                </div>
+                <input type="checkbox" class="task-checkbox">
+            </div>
+        </main>
+
+        <!-- Tombol Tambah Tugas (FAB) -->
+        <button class="fab-btn">+</button>
+    </div>
+</body>
+</html>
